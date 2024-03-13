@@ -1,4 +1,4 @@
-#### Welcome to the **SkCheez** wiki!
+Welcome to the **SkCheez** wiki!
 SkCheez is a new Skript addon, which aims to add some useful features like attribute modifiers, destroyable and placeable keys, and much more in the future.
 
 ## Attribute Modifiers
